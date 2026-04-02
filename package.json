@@ -9,9 +9,16 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@auth/core": "^0.34.3",
+    "@types/d3": "^7.4.3",
+    "d3": "^7.9.0",
+    "diff2html": "^3.4.56",
     "next": "16.2.2",
+    "next-auth": "^4.24.13",
+    "octokit": "^5.0.5",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "recharts": "^3.8.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

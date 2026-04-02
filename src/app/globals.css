@@ -1,26 +1,61 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: #0a0c0f;
+  --color-foreground: #e2e8f0;
+  --color-surface: #111318;
+  --color-border: rgba(255, 255, 255, 0.07);
+  --color-accent: #4ade80;
+  --color-accent-dim: rgba(74, 222, 128, 0.15);
+  --color-muted: #64748b;
+  --font-sans: var(--font-syne);
+  --font-mono: var(--font-ibm-plex-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  border-color: var(--color-border);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* diff2html overrides for dark theme */
+.d2h-wrapper {
+  --d2h-bg-color: #111318;
+  --d2h-code-side-bg-color: #111318;
+}
+
+.d2h-file-header {
+  background: #1a1d24 !important;
+  border-color: rgba(255, 255, 255, 0.07) !important;
+}
+
+.d2h-code-line {
+  color: #e2e8f0 !important;
+}
+
+.d2h-code-side-linenumber {
+  color: #64748b !important;
 }
